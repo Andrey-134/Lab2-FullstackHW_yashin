@@ -1,0 +1,47 @@
+# Шпаргалка по Git
+## ОСНОВНЫЕ КОМАНДЫ
+
+### Инициализация и статус
+git init                    # Инициализировать новый репозиторий
+git status                  # Показать состояние репозитория
+git log --oneline           # Показать историю коммитов (кратко)
+
+### Работа с файлами
+git add <файл>             # Добавить файл в staging area
+git add .                  # Добавить ВСЕ изменения
+git commit -m "сообщение"  # Создать коммит с сообщением
+touch <имя_файла>          # Создать пустой файл (терминал)
+
+### Ветки (Branches)
+git branch                  # Показать все ветки
+git checkout -b <имя>      # Создать и перейти в новую ветку
+git checkout <имя>         # Переключиться на ветку
+git branch -a              # Показать все ветки (включая удаленные)
+
+## РАБОТА С УДАЛЕННЫМ РЕПОЗИТОРИЕМ (GitHub/GitFlic)
+
+### Подключение
+git remote add origin <URL>  # Добавить удаленный репозиторий
+git remote -v                 # Показать подключенные репозитории
+
+### Отправка и получение
+git push -u origin main     # Отправить изменения в ветку main
+git push -u origin feature  # Отправить ветку feature на сервер
+git pull                    # Получить изменения с сервера
+
+## КОМАНДЫ ИЗ МОЕЙ ЛАБОРАТОРНОЙ РАБОТЫ
+
+### Примеры из моего проекта:
+1. Создание проекта:
+   mkdir git-practice-[Фамилия]
+   cd git-practice-[Фамилия]
+
+2. Мой первый коммит:
+   git add README.md
+   git commit -m "Initial commit: add README"
+
+3. Создание ветки feature:
+   git checkout -b feature
+
+4. Подключение к GitHub:
+   git remote add origin https://github.com/[мой-логин]/git-practice-[Фамилия].git
